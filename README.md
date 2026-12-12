@@ -1,15 +1,25 @@
-# Hi, I'm Renas 👋 / Hola, soy Renas
+# Qué onda, soy Renas 😎 / What's up, I'm Renas
 
-**EN** — IT support and security background: SIEM (QRadar), storage (Pure Storage), virtualization (VMware/VxRail). Outside work I build Minecraft mods and a self-hosted homelab.
+> "Hazlo tú, we." — mi filosofía de vida XD
 
-**ES** — Experiencia en soporte TI y seguridad: SIEM (QRadar), almacenamiento (Pure Storage) y virtualización (VMware/VxRail). Fuera del trabajo hago mods de Minecraft y un homelab self-hosted.
+**ES** — Vengo del mundo del soporte TI y la ciberseguridad: SIEM (QRadar), storage (Pure Storage) y virtualización (VMware/VxRail). Años de apagar incendios a las 3 a.m. Ahora, en mi tiempo libre, me meto a hacer mods de Minecraft, jugar con mi homelab y romper cosas solo para arreglarlas después.
 
-## What I'm into / En qué ando
+**EN** — IT support & security guy (SIEM, storage, virtualization) who spends his free time building Minecraft mods and breaking things in a homelab just to fix them again.
 
-- 🎮 Minecraft modding: PURG4TORY modpack (NeoForge 1.21.1)
-- 🏠 Homelab & self-hosting
-- 🔐 Security & SIEM
+## 🔥 En qué ando / What I'm cooking
 
-## Find me / Dónde encontrarme
+- 🎮 **PURG4TORY** — modpack de Minecraft (NeoForge 1.21.1): mods propios, catedrales góticas, catacumbas y mucho caos
+- 🏠 **Homelab** — self-hosting todo lo que se deje
+- 🔐 **Security & SIEM** — porque los logs nunca mienten (la gente sí)
+- 🎬 Contenido en YouTube, cuando el tiempo y el café dan
 
-- 📍 Costa Rica
+## 🧰 Lo que uso / Stack
+
+`QRadar` · `Pure Storage` · `VMware` · `Python` · `Linux` · `Minecraft modding`
+
+## 📍 Dónde encontrarme / Find me
+
+- Costa Rica 🇨🇷 — pura vida, mae
+- Bilingüe: me escribes en español o en inglés y no pasa nada
+
+*Si llegaste hasta acá: gracias por pasar, ahora vaya a darle una estrella a algo.* ⭐
