@@ -17,6 +17,16 @@
 - Anime, cine y música: el combustible de todo lo que hago
 - Direcciones de arte de videojuegos que me vuelan la cabeza (Cyberpunk 2077, Death Stranding...)
 
+## Galería / Gallery
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="HANcQPxWUAAhr--.jpg" alt="Dibujo: Renas" width="420">
+    </td>
+  </tr>
+</table>
+
 ## Lo que uso / Stack
 
 `QRadar` · `Pure Storage` · `VMware` · `Python` · `Linux` · `Minecraft modding`
