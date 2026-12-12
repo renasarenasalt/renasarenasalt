@@ -4,25 +4,25 @@
 
 **EN** — IT support & security guy (SIEM, storage, virtualization) who spends his free time building Minecraft mods, breaking things in a homelab just to fix them again, and geeking out over art.
 
-## 🔥 En qué ando / What I'm cooking
+## En qué ando / What I'm cooking
 
-- 🎮 **PURG4TORY** — modpack de Minecraft (NeoForge 1.21.1): mods propios, catedrales góticas, catacumbas y mucho caos
-- 🏠 **Homelab** — self-hosting todo lo que se deje
-- 🎬 Contenido en YouTube, cuando el tiempo y el café dan
+- **PURG4TORY** — modpack de Minecraft (NeoForge 1.21.1): mods propios, catedrales góticas, catacumbas y mucho caos
+- **Homelab** — self-hosting todo lo que se deje
+- Contenido en YouTube, cuando el tiempo y el café dan
 
-## 🎨 Lado artístico / Art side
+## Lado artístico / Art side
 
-- 🖌️ Diseño de iconos, modelos y paletas para mis mods (el estilo visual es media batalla)
-- 🕯️ Estética oscura y gótica: verde ácido, catedrales, penitentes y mucha atmósfera
-- 🎌 Anime, 🎞️ cine y 🎵 música: el combustible de todo lo que hago
-- 🎮 Direcciones de arte de videojuegos que me vuelan la cabeza (Cyberpunk 2077, Death Stranding...)
+- Diseño de iconos, modelos y paletas para mis mods (el estilo visual es media batalla)
+- Estética oscura y gótica: verde ácido, catedrales, penitentes y mucha atmósfera
+- Anime, cine y música: el combustible de todo lo que hago
+- Direcciones de arte de videojuegos que me vuelan la cabeza (Cyberpunk 2077, Death Stranding...)
 
-## 🧰 Lo que uso / Stack
+## Lo que uso / Stack
 
 `QRadar` · `Pure Storage` · `VMware` · `Python` · `Linux` · `Minecraft modding`
 
-## 📬 Find me
+## Find me
 
 - Bilingüe: me escribes en español o en inglés y no pasa nada
 
-*Si llegaste hasta acá: gracias por pasar, ahora vaya a darle una estrella a algo.* ⭐
+*Si llegaste hasta acá: gracias por pasar, ahora vaya a darle una estrella a algo.*
