@@ -1,6 +1,4 @@
-# Qué onda, soy Renas 😎 / What's up, I'm Renas
-
-> "Hazlo tú, we." — mi filosofía de vida XD
+# Hey, soy Renas / What's up, I'm Renas
 
 **ES** — Vengo del mundo del soporte TI y la ciberseguridad: SIEM (QRadar), storage (Pure Storage) y virtualización (VMware/VxRail). Años de apagar incendios a las 3 a.m. Ahora, en mi tiempo libre, me meto a hacer mods de Minecraft, jugar con mi homelab y romper cosas solo para arreglarlas después. Y entre log y log, dibujo y le doy a lo visual: soy aficionado al arte hasta la médula.
 
@@ -10,7 +8,6 @@
 
 - 🎮 **PURG4TORY** — modpack de Minecraft (NeoForge 1.21.1): mods propios, catedrales góticas, catacumbas y mucho caos
 - 🏠 **Homelab** — self-hosting todo lo que se deje
-- 🔐 **Security & SIEM** — porque los logs nunca mienten (la gente sí)
 - 🎬 Contenido en YouTube, cuando el tiempo y el café dan
 
 ## 🎨 Lado artístico / Art side
