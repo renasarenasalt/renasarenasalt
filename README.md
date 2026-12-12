@@ -29,7 +29,15 @@
 
 ## Lo que uso / Stack
 
-`QRadar` · `Pure Storage` · `VMware` · `Python` · `Linux` · `Minecraft modding`
+![QRadar](https://img.shields.io/badge/QRadar-555555?style=flat-square)
+![Pure Storage](https://img.shields.io/badge/Pure_Storage-555555?style=flat-square)
+![VMware](https://img.shields.io/badge/VMware-555555?style=flat-square&logo=vmware&logoColor=white)
+![Python](https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-555555?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white)
+![Android](https://img.shields.io/badge/Android-555555?style=flat-square&logo=android&logoColor=white)
+![Apple](https://img.shields.io/badge/Apple-555555?style=flat-square&logo=apple&logoColor=white)
+![Minecraft modding](https://img.shields.io/badge/Minecraft_modding-555555?style=flat-square&logo=minecraft&logoColor=white)
 
 ## Find me
 
