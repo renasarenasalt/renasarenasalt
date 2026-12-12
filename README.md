@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="HANcQPxWUAAhr--.jpg" alt="Renas" width="100%">
+  <img src="banner.jpg" alt="Renas" width="100%">
 </p>
 
 <p align="center">
