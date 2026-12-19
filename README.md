@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/renasarenasalt/cardomen"><img src="app-cardomen.png" alt="Cardomen" width="64" height="64"></a>
+&nbsp;&nbsp;
+  <a href="https://github.com/renasarenasalt/seetun"><img src="app-seetun.png" alt="Seetun" width="64" height="64"></a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=BBBBBB&center=true&vCenter=true&width=600&lines=IT+Support+%26+Security;SIEM+%C2%B7+Storage+%C2%B7+Virtualization;Minecraft+Modding;Drawing+%26+Art" alt="Typing animation">
 </p>
 
